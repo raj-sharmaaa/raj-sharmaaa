@@ -28,45 +28,13 @@
 
 <div align="center">
 
-## 📡 SYSTEM DASHBOARD
+## 📊 DEMO METRICS
 
-**PROJECT TELEMETRY · DEMO VIEW**
+![Projects](https://img.shields.io/badge/Projects-04-2563EB?style=for-the-badge)
+![Builds](https://img.shields.io/badge/Builds-98%25-16A34A?style=for-the-badge)
+![API latency](https://img.shields.io/badge/API-42ms-7C3AED?style=for-the-badge)
 
-*Illustrative sample values for visual design — not live GitHub analytics or verified performance results.*
-
-<img src="https://img.shields.io/badge/STATUS-ONLINE-22C55E?style=for-the-badge&logo=uptimekuma&logoColor=white" />
-<img src="https://img.shields.io/badge/PROFILE-PORTFOLIO-6366F1?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/MODE-DEMO-06B6D4?style=for-the-badge&logo=datadog&logoColor=white" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/PROJECTS-04-111827?style=for-the-badge&labelColor=1F2937&color=60A5FA" />
-<img src="https://img.shields.io/badge/BUILD_SUCCESS-98.6%25-111827?style=for-the-badge&labelColor=1F2937&color=34D399" />
-<img src="https://img.shields.io/badge/AVG_RESPONSE-42ms-111827?style=for-the-badge&labelColor=1F2937&color=A78BFA" />
-<img src="https://img.shields.io/badge/UPTIME_TARGET-99.9%25-111827?style=for-the-badge&labelColor=1F2937&color=FBBF24" />
-
-<br/><br/>
-
-### ⚙️ DEVELOPMENT SIGNALS
-
-| SIGNAL | SAMPLE VALUE | STATUS |
-|:--|:--:|:--:|
-| Project builds | 986 / 1,000 | 🟢 Stable |
-| API test coverage | 92% | 🟢 Healthy |
-| Open project tasks | 18 | 🔵 In progress |
-| Active prototypes | 3 | 🟣 Exploring |
-
-<br/>
-
-### 🧩 CURRENT FOCUS
-
-<img src="https://img.shields.io/badge/AI%20%26%20Automation-Exploring-7C3AED?style=flat-square" />
-<img src="https://img.shields.io/badge/Cloud%20Projects-Building-2563EB?style=flat-square" />
-<img src="https://img.shields.io/badge/Backend%20Engineering-Learning-0891B2?style=flat-square" />
-
-<br/><br/>
-
-<sub>Dashboard concept • Numbers are fictional placeholders • Updated manually</sub>
+<sub>Fictional sample values · Not live analytics</sub>
 
 </div>
 
