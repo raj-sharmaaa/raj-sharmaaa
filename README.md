@@ -26,16 +26,47 @@
 
 ---
 
-## 📊 Live Metrics & Telemetry
-
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=raj-sharmaaa&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raj-sharmaaa&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+## 📡 SYSTEM DASHBOARD
+
+**PROJECT TELEMETRY · DEMO VIEW**
+
+*Illustrative sample values for visual design — not live GitHub analytics or verified performance results.*
+
+<img src="https://img.shields.io/badge/STATUS-ONLINE-22C55E?style=for-the-badge&logo=uptimekuma&logoColor=white" />
+<img src="https://img.shields.io/badge/PROFILE-PORTFOLIO-6366F1?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/MODE-DEMO-06B6D4?style=for-the-badge&logo=datadog&logoColor=white" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/PROJECTS-04-111827?style=for-the-badge&labelColor=1F2937&color=60A5FA" />
+<img src="https://img.shields.io/badge/BUILD_SUCCESS-98.6%25-111827?style=for-the-badge&labelColor=1F2937&color=34D399" />
+<img src="https://img.shields.io/badge/AVG_RESPONSE-42ms-111827?style=for-the-badge&labelColor=1F2937&color=A78BFA" />
+<img src="https://img.shields.io/badge/UPTIME_TARGET-99.9%25-111827?style=for-the-badge&labelColor=1F2937&color=FBBF24" />
+
+<br/><br/>
+
+### ⚙️ DEVELOPMENT SIGNALS
+
+| SIGNAL | SAMPLE VALUE | STATUS |
+|:--|:--:|:--:|
+| Project builds | 986 / 1,000 | 🟢 Stable |
+| API test coverage | 92% | 🟢 Healthy |
+| Open project tasks | 18 | 🔵 In progress |
+| Active prototypes | 3 | 🟣 Exploring |
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=raj-sharmaaa&theme=tokyonight&hide_border=true" width="98%" />
+### 🧩 CURRENT FOCUS
+
+<img src="https://img.shields.io/badge/AI%20%26%20Automation-Exploring-7C3AED?style=flat-square" />
+<img src="https://img.shields.io/badge/Cloud%20Projects-Building-2563EB?style=flat-square" />
+<img src="https://img.shields.io/badge/Backend%20Engineering-Learning-0891B2?style=flat-square" />
+
+<br/><br/>
+
+<sub>Dashboard concept • Numbers are fictional placeholders • Updated manually</sub>
 
 </div>
 
