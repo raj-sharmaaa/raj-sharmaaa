@@ -16,41 +16,6 @@
 
 </div>
 
-## 🚀 About Me
-
-- 🏢 **Founder & Lead Architect** at **[ScamShield](https://github.com/raj-sharmaaa/ScamShield)** — Architected an ultra-low latency real-time threat analysis platform handling **10M+ daily events** with deterministic sub-5ms rule engines.
-- 📡 **Creator** of **[CrowdMap](https://github.com/raj-sharmaaa/CrowdMap)** — Real-time spatial traffic intelligence engine processing stream telemetry via Kafka & Rust ML models.
-- 🛠️ Currently benchmarking **custom eBPF packet filters** & scaling distributed microservices with **AWS Lambda, Elastic Kubernetes Service (EKS), and Redis Cluster**.
-- 🏆 Processed **over 1,000,000 requests/sec** under load testing using high-concurrency Python (Gevent/AsyncIO) and Go runtime optimizations.
-- 📜 Published researcher on **Explainable AI in Cybersecurity & Zero-Trust Threat Vectors**.
-
----
-
-## 💻 Tech Stack & Weapons of Choice
-
-### **Languages & Runtimes**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
-
-### **Cloud, Backend & Infrastructure**
-<p>
-  <img src="https://img.shields.io/badge/AWS_EC2/Lambda/S3-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-</p>
-
----
-
 ## 🛠️ Featured High-Scale Systems
 
 | Project | Tech Stack | Highlights / Benchmarks |
@@ -78,7 +43,7 @@
 
 ## 📫 Direct Transmission & Contact
 
-- **Email:** [sharmarajdeep2011@gmail.com](mailto:sharmarajdeep2011@gmail.com)
+- **Email:** [sharmarajdeep2011@gmail.com](mailto:sharmaraj2011@gmail.com)
 - **LinkedIn:** [linkedin.com/in/rajdeepsharmaa](https://www.linkedin.com/in/rajdeepsharmaa)
 - **Location:** Mumbai / Worldwide (Remote System Architect)
 
